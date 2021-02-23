@@ -18,3 +18,6 @@ TWinSQLA is a light framework for mapping SQL statements to python functions and
         which is Java framework for accessing databases.
 - Since [SQLAlchemy](https://github.com/sqlalchemy/sqlalchemy) core is used for accessing databases,
     SQLAlchemy core features can be utilized. (such as connection pool)
+
+# Help improve our library and documentation
+If any feedback, questions, or bugs etc, please add an issue or pull request and we will get back to you.
