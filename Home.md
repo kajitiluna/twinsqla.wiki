@@ -19,5 +19,10 @@ TWinSQLA is a light framework for mapping SQL statements to python functions and
 - Since [SQLAlchemy](https://github.com/sqlalchemy/sqlalchemy) core is used for accessing databases,
     SQLAlchemy core features can be utilized. (such as connection pool)
 
+## Index
+1. [Usage](/kajitiluna/twinsqla/wiki/1.-Usage)
+1. [API Reference](/kajitiluna/twinsqla/wiki/2.-API-Reference)
+1. [SQL Template](/kajitiluna/twinsqla/wiki/3.-SQL-Template)
+
 ## Help improve our library and documentation
 If any feedback, questions, or bugs etc, please add an issue or pull request and we will get back to you.
